@@ -6,7 +6,7 @@ The Minimum Viable Product (MVP) for the IE Bank app focuses on delivering essen
 The Admin Portal is designed for bank administrators to manage users effectively. It includes CRUD (Create, Read, Update, Delete) functionalities, allowing admins to perform essential user management operations.
 
 * **FR 1:** The application must provide a default administrator account with a username and password. The admin account must be able to access the Users Management Portal after successful login.
-* **FR 2: **Upon logging into the Users Management Portal, a bank administrator can:
+**FR2:** Upon logging into the Users Management Portal, a bank administrator can:
 * List all registered bank users.
 * Create new bank user profiles, including assigning initial credentials.
 * Update bank user information, such as contact details or status.
