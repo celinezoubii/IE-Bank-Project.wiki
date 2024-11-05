@@ -40,7 +40,7 @@ Users and admins must enter their username and password to access their respecti
 Credentials are stored securely, with passwords hashed in the database to prevent unauthorized access.
 No advanced methods (such as biometrics, tokens, or OAuth) are used in this MVP, keeping authentication simple yet effective.
 
-1. Frontend Simplicity:
+1.Frontend Simplicity:
 
 The interface is designed for ease of use, focusing on essential functionality without aesthetic enhancements.
 Compatibility across browsers and devices is limited to ensure simplicity, aiming for an MVP that meets basic usability standards without focusing on responsiveness or design variations.
