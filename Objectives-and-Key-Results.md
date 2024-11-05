@@ -12,3 +12,10 @@ This objective focuses on creating a positive experience for users by ensuring t
 **Objective 2: Strengthen Security and Data Protection**
 Security is critical for a banking platform. This objective ensures that all user data is handled securely and that the MVP meets essential security standards.
 
+* KR 1: Ensure 100% of passwords are stored as securely hashed and salted values in the database.
+* KR 2: Conduct security testing to identify and resolve at least 95% of critical vulnerabilities before deployment.
+* KR 3: Achieve a 100% pass rate for all authentication and authorization tests to prevent unauthorized access.
+* KR 4: Educate 100% of development team members on security best practices and compliance requirements to ensure adherence to secure coding standards.
+* KR 5: Set up automated monitoring for user login attempts to detect and block suspicious activity, with a response time of under 5 minutes for potential breaches.
+
+
