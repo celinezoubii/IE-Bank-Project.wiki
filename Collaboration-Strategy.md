@@ -1,5 +1,4 @@
-## **Collaboration Strategy **
-
+## Collaboration Strategy
 ## Overview 
 
 Our team uses Slack as the primary hub for communication and task management. To streamline workflows, we’ve integrated Slack with GitHub and Azure Boards to enable real-time notifications and seamless collaboration.
