@@ -11,6 +11,7 @@ Our team uses Slack as the primary hub for communication and task management. To
 1. Installed the GitHub app in Slack.
 1. Subscribed to repository events using /github subscribe [repo-url].
 1. Configured notifications for pull requests, issues, and commits.
+
 2. Azure Boards - Slack
 * Purpose: Notify the team about updates in Azure Boards, such as new work items or status changes.
 * Setup:
