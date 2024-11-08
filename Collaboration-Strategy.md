@@ -18,6 +18,12 @@ Our team uses Slack as the primary hub for communication and task management. To
 1. Linked the project to the Slack channel using /azboards link.
 1. Configured subscriptions for work item updates using /azboards subscriptions add.
 
+**Zoom - Slack**
+* Purpose: Simplify meeting scheduling and video calls directly from Slack.
+* Setup:
+1. Installed the Zoom app in Slack.
+1. Enabled /zoom commands for starting and scheduling meetings
+
 ## Slack Channels
 * #devops: For DevOps-related updates, including Azure Boards and pipeline notifications.
 * #github-updates: Notifications for GitHub pull requests, issues, and commits.
